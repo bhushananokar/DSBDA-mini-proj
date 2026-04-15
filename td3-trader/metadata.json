@@ -1,0 +1,5 @@
+{
+  "name": "TD3 Trader",
+  "description": "High-frequency AI trading dashboard with TD3 reinforcement learning models.",
+  "requestFramePermissions": []
+}

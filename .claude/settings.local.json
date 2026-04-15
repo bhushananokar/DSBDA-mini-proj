@@ -1,0 +1,21 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(c:/Users/PC/Desktop/Projects/cli-1/venv/Scripts/pip install:*)",
+      "Bash(c:/Users/PC/Desktop/Projects/cli-1/venv/Scripts/pip list:*)",
+      "Bash(c:/Users/PC/Desktop/Projects/cli-1/venv/Scripts/python evaluate.py --iters 500 --no-plot)",
+      "Bash(c:/Users/PC/Desktop/Projects/cli-1/venv/Scripts/python evaluate.py --iters 500)",
+      "Bash(c:/Users/PC/Desktop/Projects/cli-1/venv/Scripts/python evaluate.py --episodes 5 --no-plot)",
+      "Bash(venv/Scripts/pip list:*)",
+      "Bash(npm audit:*)",
+      "Bash(pip install:*)",
+      "Bash(python -c \"import lightgbm; print\\('LightGBM', lightgbm.__version__\\)\")",
+      "Bash(python -c ':*)",
+      "Bash(python -c \"import sys; open\\('.graphify_python', 'w'\\).write\\(sys.executable\\)\")",
+      "Bash(rm -f .graphify_cached.json .graphify_uncached.txt .graphify_semantic_new.json)",
+      "Bash(mkdir -p graphify-out)",
+      "Bash(rm -f .graphify_detect.json .graphify_extract.json .graphify_ast.json .graphify_semantic.json .graphify_analysis.json .graphify_labels.json .graphify_python)",
+      "Bash(rm -f graphify-out/.needs_update)"
+    ]
+  }
+}
